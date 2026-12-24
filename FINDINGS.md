@@ -20,7 +20,7 @@ inventory, with licences and the specific files worth reading, is in
 
 The async-TAP NEOWISE fetcher landed in the same release, and verifying it
 found a non-total `ORDER BY` that resolved 27,802 bodies by arrival order; see
-[versions.md > catalog v1.2.0](https://github.com/loggger101/economicspace/blob/main/versions.md#catalog-v120). The rest of
+[versions.md > catalog v1.2.0](https://github.com/loggger101/economicspace/blob/notes-v1.105.0/versions.md#catalog-v120). The rest of
 this document is the audit as written on 2026-09-03, kept as the measurement
 record.
 
