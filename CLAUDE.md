@@ -27,7 +27,9 @@ LF line endings, and the notes' relative links.
   belongs to the release it was taken on. Add a new measurement as a new,
   dated section, and note a figure that has moved in README.
 - When the notes say "this repo" they mean economicspace, where they were
-  written. `modules/`, `verify.py`, `MODEL.md` and the like are its files.
+  written. `modules/`, `verify.py`, `MODEL.md` and the like were its files;
+  since 2026-12-24 `calc.py`, `verify.py` and `MODEL.md` are in
+  [spacemission](https://github.com/loggger101/spacemission).
 - The probes read only. They run with an economicspace checkout as the working
   directory, never write into its `asteroid_pipeline/`, never run a Stage, and
   never import its modules, because importing `modules/calc.py` runs its
