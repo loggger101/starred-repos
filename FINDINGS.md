@@ -15,7 +15,7 @@ inventory, with licences and the specific files worth reading, is in
 | F1, the whole plane change charged at departure | not applied, deliberately: F4 measures it making the estimator worse in every inclination band |
 | F2, taxonomy guessed for most NEOs | open. The SDSS table is committed here as a check; composition is still a point estimate |
 | F3, pandas 3 dtype inference unprobed | closed by `probe_pandas_dtypes` in `platform_check.py` |
-| F4, the estimator optimistic by ~11% | open; a documented limitation in [MODEL.md](https://github.com/loggger101/economicspace/blob/main/MODEL.md) |
+| F4, the estimator optimistic by ~11% | open; a documented limitation in [MODEL.md](https://github.com/loggger101/spacemission/blob/main/MODEL.md) |
 | F5, `mean_anomaly_deg` stored without its epoch | applied in catalog `1.2.0` (master `1.23.0`); the builder is now [AsteroidCatalog](https://github.com/loggger101/AsteroidCatalog) |
 
 The async-TAP NEOWISE fetcher landed in the same release, and verifying it
