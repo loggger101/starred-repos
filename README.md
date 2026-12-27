@@ -124,7 +124,7 @@ py ../starred-repos/probe_nhats_legs.py --n 400 --seed 1
 | `probe_nhats_legs.py` | JPL's outbound legs against the shipped estimator and F4's oracle, on NHATS's object-mode trajectories (F20). Reproduces the docstring and solver checks, checks JPL's legs and parking orbit, and flies JPL's own trajectories from catalog elements, first | over an hour replayed; a live run adds at least 10 minutes of requests, more if JPL throttles it |
 | `run_all.py` | not a probe: runs the probes and compares their headline figures with [`figures.json`](figures.json); see [Checks](#checks) | the sum of the probes |
 | `snapshots.py` | not a probe: records and replays every network response | - |
-| `orbital.py` | Kepler solver, elements to state vectors, and a validated Izzo Lambert solver, corrected on 2026-11-04 for short flights. `probe_lambert.py` imports it; it is not a probe. This is the only copy of the solvers and the one F4 was measured with. economicspace's root `orbital.py` keeps just `elements_to_state`, for the dashboard's orbit diagram, and the two copies of that function are the same text | - |
+| `orbital.py` | Kepler solver, elements to state vectors, and a validated Izzo Lambert solver, corrected on 2026-11-04 for short flights. `probe_lambert.py` imports it; it is not a probe. This is the only copy of the solvers and the one F4 was measured with. [spaceview](https://github.com/loggger101/spaceview)'s `orbital.py` keeps just `elements_to_state`, for the dashboard's orbit diagram (economicspace had it until its master v1.110.0), and the two copies of that function are the same text | - |
 
 The figures in the notes were taken on whatever catalog release was installed
 at the time, and a re-run against a later release moves them. On 2026-10-20
